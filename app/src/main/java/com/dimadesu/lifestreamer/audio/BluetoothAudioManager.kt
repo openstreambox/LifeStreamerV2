@@ -606,7 +606,7 @@ class BluetoothAudioManager internal constructor(
                 }
 
                 val filter = IntentFilter(AudioManager.ACTION_SCO_AUDIO_STATE_UPDATED)
-                ContextCompat.registerReceiver(ctx, receiver, filter, ContextCompat.RECEIVER_NOT_EXPORTED)
+                ContextCompat.registerReceiver(ctx, receiver, filter, ContextCompat.RECEIVER_EXPORTED)
                 scoDisconnectReceiver = receiver
             }
 
